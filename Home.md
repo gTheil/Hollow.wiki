@@ -43,10 +43,10 @@ Desenvolver um jogo no gênero _Metroidvania_ que encoraje o jogador a explorar 
 * [RF 014] O jogador deve poder continuar um jogo previamente salvo.
 
 ### Requisitos Não-Funcionais:
-* O jogo deverá ser desenvolvido utilizando a ferramenta Unity;
-* O jogo deverá estar disponível para Windows;
-* O jogo deverá estar disponível para jogabilidade _single-player_;
-* O jogo não deverá estar conectado à web.
+* [RFN 001] O jogo deverá ser desenvolvido utilizando a ferramenta Unity;
+* [RFN 002] O jogo deverá estar disponível para Windows;
+* [RFN 003] O jogo deverá estar disponível para jogabilidade _single-player_;
+* [RFN 004] O jogo não deverá estar conectado à web.
 
 ### Cronograma:
 | Etapa        | Março | Abril | Maio | Junho | 
