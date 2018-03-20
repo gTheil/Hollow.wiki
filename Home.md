@@ -12,7 +12,7 @@ Desenvolver um jogo no gênero _Metroidvania_ que encoraje o jogador a explorar 
 
 ### Objetivos Específicos:
 * Elaborar a proposta do projeto;
-* Elaborar o diagrama de classes do projeto;
+* Elaborar o diagrama ER do projeto;
 * Definir as tecnologias utilizadas no projeto;
 * Desenvolver as mecânicas do personagem jogável;
 * Implementar sistema de itens coletáveis;
@@ -44,7 +44,7 @@ Desenvolver um jogo no gênero _Metroidvania_ que encoraje o jogador a explorar 
 |Etapa|Março|Abril|Maio|Junho|Julho|Agosto|Setembro|Outubro|Novembro|Dezembro|
 |-|-|-|-|-|-|-|-|-|-|-|
 |Elaborar Proposta|X||||||||||
-|Elaborar Diagrama|X|X|||||||||
+|Elaborar Diagrama ER|X|X|||||||||
 |Definir Tecnologias||X|||||||||
 |Desenvolver Mecânicas||X|X||||||||
 |Implementar Itens|||X|X|||||||
