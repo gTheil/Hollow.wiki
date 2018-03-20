@@ -5,7 +5,7 @@
 * Orientador: Dartagnan Farias
 
 ### Motivação:
-O desenvolvimento desse jogo visa explorar e jogar com as convenções dos jogos _Metroidvania_, que têm a maioria do seu _gameplay_ voltado à exploração do cenário, descoberta de itens e habilidades que mudam como o personagem jogável interage com tal cenário, assim como a descoberta de áreas secretas. _Hollow_ tem como objetivo basear-se em tais convenções, porém fazer a seguinte pergunta: "o que pode ser considerado uma 'habilidade'?" Por exemplo, em _Hollow_, o personagem começa o jogo sem a habilidade mais básica dos jogos de plataforma: pular. Através da coleta de um item, ele descobre a "Gravidade", ganhando tanto a "habilidade" de pular como a "habilidade" de cair de um penhasco. _Hollow_ utiliza esse exemplo do começo do jogo para moldar as expectativas do jogador e jogar com elas.
+O desenvolvimento desse sistema visa explorar e jogar com as convenções dos jogos _Metroidvania_, que têm a maioria do seu _gameplay_ voltado à exploração do cenário, descoberta de itens e habilidades que mudam como o personagem jogável interage com tal cenário, assim como a descoberta de áreas secretas. _Hollow_ tem como objetivo basear-se em tais convenções, porém fazer a seguinte pergunta: "o que pode ser considerado uma 'habilidade'?" Por exemplo, em _Hollow_, o personagem começa o jogo sem a habilidade mais básica dos jogos de plataforma: pular. Através da coleta de um item, ele descobre a "Gravidade", ganhando tanto a "habilidade" de pular como a "habilidade" de cair de um penhasco. _Hollow_ utiliza esse exemplo do começo do jogo para moldar as expectativas do jogador e jogar com elas.
 
 ### Objetivo Geral:
 Desenvolver um jogo no gênero _Metroidvania_ que encoraje o jogador a explorar o cenário do jogo, porém também jogue com as convenções do gênero, tão baseado em coleta de itens e habilidades, para criar uma experiência inovadora.
@@ -19,7 +19,8 @@ Desenvolver um jogo no gênero _Metroidvania_ que encoraje o jogador a explorar 
 * Desenvolver habilidades que alteram as mecânicas do personagem;
 * Desenvolver inimigos que sirvam de obstáculo ao jogador;
 * Desenvolver o mapa do jogo;
-* Implementar gráficos para representar os elementos do jogo;
+* Implementar testes de funcionalidade;
+* Implementar arte para representar os elementos do jogo;
 * Implementar música e efeitos sonoros.
 
 ### Requisitos Funcionais:
@@ -29,10 +30,8 @@ Desenvolver um jogo no gênero _Metroidvania_ que encoraje o jogador a explorar 
 * [RF 004] O personagem deve receber dano de obstáculos do cenário;
 * [RF 005] O personagem deve coletar itens;
 * [RF 006] O personagem deve utilizar habilidades;
-* [RF 007] Os inimigos devem causar dano ao personagem;
-* [RF 008] Os inimigos devem receber dano do personagem;
-* [RF 009] O jogador deve poder salvar seu progresso atual;
-* [RF 010] O jogador deve poder continuar um jogo previamente salvo.
+* [RF 007] O jogador deve poder salvar seu progresso atual;
+* [RF 008] O jogador deve poder continuar um jogo previamente salvo.
 
 ### Requisitos Não-Funcionais:
 * [RFN 001] O sistema deve ser desenvolvido utilizando a ferramenta _Unity_;
@@ -41,15 +40,16 @@ Desenvolver um jogo no gênero _Metroidvania_ que encoraje o jogador a explorar 
 * [RFN 004] O sistema não deve estar conectado à web.
 
 ### Cronograma:
-|Etapa|Março|Abril|Maio|Junho|Julho|Agosto
-|-|-|-|-|-|-|-|
-|Elaborar Proposta|X||||||
-|Elaborar Diagrama|X||||||
-|Definir Tecnologias||X|||||
-|Desenvolver Mecânicas||X|X||||
-|Implementar Itens|||X||||
-|Desenvolver Habilidades|||X|X|X||
-|Desenvolver Inimigos||||X|X|X|
-|Desenvolver Mapa|||||X|X|
-|Implementar Gráficos|||||X|X|
-|Implementar Música/Efeitos Sonoros||||||X|
+|Etapa|Março|Abril|Maio|Junho|Julho|Agosto|Setembro|Outubro|Novembro|Dezembro|
+|-|-|-|-|-|-|-|-|-|-|-|
+|Elaborar Proposta|X||||||||||
+|Elaborar Diagrama|X|X|||||||||
+|Definir Tecnologias||X|||||||||
+|Desenvolver Mecânicas||X|X||||||||
+|Implementar Itens|||X|X|||||||
+|Desenvolver Habilidades|||X|X|X|X|||||
+|Desenvolver Inimigos||||X|X|X|X||||
+|Desenvolver Mapa|||||||X|X|X||
+|Implementar Testes|||||||||X|X|
+|Implementar Arte|||||||||X|X|
+|Implementar Música/Efeitos Sonoros||||||||||X|
