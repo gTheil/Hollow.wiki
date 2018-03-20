@@ -7,11 +7,6 @@
 ### Motivação:
 O desenvolvimento desse jogo visa explorar e jogar com as convenções dos jogos _Metroidvania_, que têm a maioria do seu _gameplay_ voltado à exploração do cenário, descoberta de itens e habilidades que mudam como o personagem jogável interage com tal cenário, assim como a descoberta de áreas secretas. _Hollow_ tem como objetivo basear-se em tais convenções, porém fazer a seguinte pergunta: "o que pode ser considerado uma 'habilidade'?" Por exemplo, em _Hollow_, o personagem começa o jogo sem a habilidade mais básica dos jogos de plataforma: pular. Através da coleta de um item, ele descobre a "Gravidade", ganhando tanto a "habilidade" de pular como a "habilidade" de cair de um penhasco. _Hollow_ utiliza esse exemplo do começo do jogo para moldar as expectativas do jogador e jogar com elas.
 
-### Referências:
-* _Super Metroid_;
-* _Castlevania: Symphony of the Night_;
-* _Sandy's Adventures_.
-
 ### Objetivo Geral:
 Desenvolver um jogo no gênero _Metroidvania_ que encoraje o jogador a explorar o cenário do jogo, porém também jogue com as convenções do gênero, tão baseado em coleta de itens e habilidades, para criar uma experiência inovadora.
 
@@ -46,15 +41,15 @@ Desenvolver um jogo no gênero _Metroidvania_ que encoraje o jogador a explorar 
 * [RFN 004] O sistema não deve estar conectado à web.
 
 ### Cronograma:
-| Etapa        | Março | Abril | Maio | Junho | Julho | Agosto
-| ------------ | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-| Elaborar Proposta      | X           |             |             |             |             |             |
-| Elaborar Diagrama     | X           |             |             |             |             |             |
-| Definir Tecnologias      |            | X           |             |             |             |             |
-| Desenvolver Mecânicas |             | X           | X            |             |             |             |
-| Implementar Itens  |             |             | X            |              |              |             |
-| Desenvolver Habilidades  |             |             | X           | X           | X            |              |
-| Desenvolver Inimigos        |             |             |             | X            | X            | X            |
-| Desenvolver Mapa    |             |             |             |             | X            | X            |
-| Implementar Gráficos    |             |             |             |            | X            | X            |
-| Implementar Música/Efeitos Sonoros  |             |             |             |            |             | X            |
+|Etapa|Março|Abril|Maio|Junho|Julho|Agosto
+|-|-|-|-|-|-|-|
+|Elaborar Proposta|X||||||
+|Elaborar Diagrama|X||||||
+|Definir Tecnologias||X|||||
+|Desenvolver Mecânicas||X|X||||
+|Implementar Itens|||X||||
+|Desenvolver Habilidades|||X|X|X||
+|Desenvolver Inimigos||||X|X|X|
+|Desenvolver Mapa|||||X|X|
+|Implementar Gráficos|||||X|X|
+|Implementar Música/Efeitos Sonoros||||||X|
