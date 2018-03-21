@@ -4,11 +4,19 @@
 * Discente: Felipe Schmalfuss Theil
 * Orientador: Dartagnan Farias
 
+### Proposta:
+_Hollow_ é um jogo no estilo _Metroidvania_ que pretende oferecer uma experiência inovadora ao jogar com as convenções do gênero. À medida que o jogador explora o cenário, enfrenta inimigos e coleta itens, _Hollow_ irá mostrar que até mesmo as características mais básicas dos jogos de plataforma podem ser consideradas _upgrades_. Controlando um personagem que inicialmente só pode se movimentar, o jogador irá descobrir conceitos como a "Gravidade", recebendo o poder de pular mas também a possibilidade de cair; ou a "Morte", recebendo o poder de matar um inimigo mas também o perigo de morrer.
+
 ### Motivação:
-O desenvolvimento desse sistema visa explorar e jogar com as convenções dos jogos do gênero _Metroidvania_, que têm a maioria do seu _gameplay_ voltado à exploração do cenário, descoberta de itens e habilidades que mudam como o personagem jogável interage com tal cenário, assim como a descoberta de áreas secretas. _Hollow_ tem como objetivo basear-se em tais convenções, porém fazer a seguinte pergunta: "o que pode ser considerado uma 'habilidade'?" Por exemplo, em _Hollow_, o personagem começa o jogo sem a habilidade mais básica dos jogos de plataforma: pular. Através da coleta de um item, ele descobre a "Gravidade", ganhando tanto a "habilidade" de pular como a "habilidade" de cair de um penhasco. _Hollow_ utiliza esse exemplo do começo do jogo para moldar as expectativas do jogador e jogar com elas.
+Esse sistema está sendo desenvolvido para as unidades curriculares Trabalho de Conclusão de Curso I e II do curso de Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia Senac Pelotas. A escolha foi feita pelo desafio de desenvolver um jogo pela primeira vez. O conceito do jogo foi escolhido para tentar desafiar as convenções do gênero _Metroidvania_.
+
+### Referências:
+* _Metroid_ (Nintendo Entertainment System, 1987);
+* _Castlevania: Symphony of the Night_ (PlayStation, 1997);
+* _Bunny Must Die! Chelsea and the 7 Devils_ (PC Windows, 2006).
 
 ### Objetivo Geral:
-Desenvolver um jogo no gênero _Metroidvania_ que provoque o jogador a explorar o cenário do jogo e jogue com as convenções do gênero, tão baseado na coleta de itens e habilidades, para criar uma experiência inovadora.
+Desenvolver um jogo no estilo _Metroidvania_ que honre as convenções do gênero ao mesmo tempo que joga com as mesmas, criando uma experiência prazerosa através de um sistema de habilidades inovador.
 
 ### Objetivos Específicos:
 * Desenvolver as mecânicas do personagem jogável;
