@@ -42,13 +42,13 @@ Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estab
 * [RFN 001] O sistema deve ser desenvolvido utilizando a ferramenta _Unity_;
 * [RFN 002] O sistema deve estar disponível para o sistema operacional _Windows_;
 * [RFN 003] O sistema deve estar disponível para jogabilidade _single-player_;
-* [RFN 004] O sistema não deve estar conectado à web.
+* [RFN 004] O sistema não deve exigir conexão à web.
 
 ### Cronograma:
 |Etapa|Março|Abril|Maio|Junho|Julho|Agosto|Setembro|Outubro|Novembro|Dezembro|
 |-|-|-|-|-|-|-|-|-|-|-|
 |Elaborar Proposta|X||||||||||
-|Elaborar Diagrama ER|X|X|X||||||||
+|Elaborar Diagrama de Classes/ER|X|X|X||||||||
 |Definir Tecnologias||X|X||||||||
 |Desenvolver Mecânicas||X|X|X|||||||
 |Implementar Itens|||X|X|||||||
