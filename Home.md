@@ -1,11 +1,11 @@
-## Hollow: jogo de plataforma 2D _Metroidvania_
+## Hollow: jogo de ação-aventura 2D _Metroidvania_
 
 * Curso: Análise e Desenvolvimento de Sistemas
 * Discente: Felipe Schmalfuss Theil
 * Orientador: Dartagnan Farias
 
 ### Proposta:
-_Hollow_ é um jogo de ação-aventura do subgênero _Metroidvania_ que pretende oferecer uma experiência inovadora ao jogar com as convenções do gênero. À medida que o jogador explora o cenário, enfrenta inimigos e coleta itens - gameplay típico dos jogos _Metroidvania_ - _Hollow_ irá mostrar que até mesmo as características mais básicas dos jogos de ação-aventura podem ser consideradas _upgrades_. Controlando um personagem que inicialmente só pode se movimentar, o jogador irá descobrir conceitos como a "Gravidade", recebendo o poder de pular mas também a possibilidade de cair; ou a "Morte", recebendo o poder de matar um inimigo mas também o perigo de morrer. Dessa forma, _Hollow_ irá moldar e subverter as expectativas do jogador.
+_Hollow_ é um jogo de ação-aventura do subgênero _Metroidvania_ que pretende oferecer uma experiência inovadora ao jogar com as convenções do gênero. À medida que o jogador explora o cenário, enfrenta inimigos e coleta itens - jogabilidade típica dos jogos _Metroidvania_ - _Hollow_ irá mostrar que até mesmo as características mais básicas dos jogos de ação-aventura podem ser consideradas _upgrades_. Controlando um personagem que inicialmente só pode se movimentar, o jogador irá descobrir conceitos como a "Gravidade", recebendo o poder de pular mas também a possibilidade de cair; ou a "Morte", ganhando conhecimento do perigo de morrer apenas ao matar um inimigo. Dessa forma, _Hollow_ irá moldar o personagem a partir das ações tomadas pelo jogador.
 
 ### Motivação:
 Esse sistema está sendo desenvolvido para as unidades curriculares Trabalho de Conclusão de Curso I e II do curso de Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia Senac Pelotas. A escolha foi feita pelo desafio de desenvolver um jogo pela primeira vez. O conceito do jogo foi escolhido para tentar desafiar as convenções do gênero _Metroidvania_.
