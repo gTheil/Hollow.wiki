@@ -43,7 +43,7 @@ Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estab
 * [RFN 002] O sistema deve estar disponível para o sistema operacional _Windows_;
 * [RFN 003] O sistema deve estar disponível para jogabilidade _single-player_;
 * [RFN 004] O sistema não deve exigir conexão à web.
-
+- [ ] 
 ### Cronograma:
 |Etapa|Março|Abril|Maio|Junho|Julho|Agosto|Setembro|Outubro|Novembro|Dezembro|
 |-|-|-|-|-|-|-|-|-|-|-|
