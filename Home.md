@@ -2,7 +2,7 @@
 
 * Curso: Análise e Desenvolvimento de Sistemas
 * Discente: Felipe Schmalfuss Theil
-* Orientador: Dartagnan Farias
+* Orientador: Dartagnan Dias de Farias
 
 ### Introdução:
 _Hollow_ é um jogo de ação-aventura do subgênero _Metroidvania_ que pretende oferecer uma experiência inovadora ao jogar com as convenções do gênero. _Hollow_ irá mostrar que até mesmo as características mais básicas dos jogos de ação-aventura podem ser consideradas _upgrades_. Controlando um personagem que inicialmente só pode se movimentar, o jogador irá descobrir conceitos como a "Gravidade", recebendo o poder de pular mas também a possibilidade de cair; ou a "Morte", recebendo o perigo de morrer apenas ao matar um inimigo. Dessa forma, _Hollow_ irá moldar o personagem não a partir de itens coletáveis, mas a partir das ações tomadas pelo jogador.
