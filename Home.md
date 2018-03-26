@@ -4,23 +4,25 @@
 * Discente: Felipe Schmalfuss Theil
 * Orientador: Dartagnan Farias
 
-### Proposta:
-_Hollow_ é um jogo de ação-aventura do subgênero _Metroidvania_ que pretende oferecer uma experiência inovadora ao jogar com as convenções do gênero. À medida que o jogador explora o cenário, enfrenta inimigos e coleta itens - jogabilidade típica dos jogos _Metroidvania_ - _Hollow_ irá mostrar que até mesmo as características mais básicas dos jogos de ação-aventura podem ser consideradas _upgrades_. Controlando um personagem que inicialmente só pode se movimentar, o jogador irá descobrir conceitos como a "Gravidade", recebendo o poder de pular mas também a possibilidade de cair; ou a "Morte", ganhando conhecimento do perigo de morrer apenas ao matar um inimigo. Dessa forma, _Hollow_ irá moldar o personagem a partir das ações tomadas pelo jogador.
+### Introdução:
+_Hollow_ é um jogo de ação-aventura do subgênero _Metroidvania_ que pretende oferecer uma experiência inovadora ao jogar com as convenções do gênero. _Hollow_ irá mostrar que até mesmo as características mais básicas dos jogos de ação-aventura podem ser consideradas _upgrades_. Controlando um personagem que inicialmente só pode se movimentar, o jogador irá descobrir conceitos como a "Gravidade", recebendo o poder de pular mas também a possibilidade de cair; ou a "Morte", recebendo o perigo de morrer apenas ao matar um inimigo. Dessa forma, _Hollow_ irá moldar o personagem não a partir de itens coletáveis, mas a partir das ações tomadas pelo jogador.
 
-### Motivação:
-Esse sistema está sendo desenvolvido para as unidades curriculares Trabalho de Conclusão de Curso I e II do curso de Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia Senac Pelotas. A escolha foi feita pelo desafio de desenvolver um jogo pela primeira vez. O conceito do jogo foi escolhido para tentar desafiar as convenções do gênero _Metroidvania_.
+### _Metroidvania_:
+O subgênero _Metroidvania_ passou a ser reconhecido com o lançamento de _Castlevania: Symphony of the Night_ para o PlayStation na década de 1990. Este jogo combinava o conceito e a estética da série _Castlevania_ com jogabilidade inspirada pelo jogo _Metroid_, lançado para o Nintendo Entertainment System na década de 1980. O jogador era convidado a explorar o mapa do jogo, enfrentar inimigos, descobrir segredos e adquirir habilidades que mudavam a maneira como se jogava com o personagem. Dessa forma, cria-se um _gameplay loop_ onde o jogador utiliza habilidades adquiridas em áreas futuras para adentrar áreas antes inacessíveis.
 
 ### Referências:
 * _Metroid_ (Nintendo Entertainment System, 1987);
 * _Castlevania: Symphony of the Night_ (PlayStation, 1997);
 * _Bunny Must Die! Chelsea and the 7 Devils_ (Windows, 2006).
 
+### Motivação:
+Esse sistema está sendo desenvolvido para as unidades curriculares Trabalho de Conclusão de Curso I e II do curso de Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia Senac Pelotas. A escolha foi feita pelo desafio de desenvolver um jogo pela primeira vez. O conceito do jogo foi escolhido para tentar desafiar as convenções do gênero _Metroidvania_.
+
 ### Objetivo Geral:
 Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estabelecidas por seus predecessores ao mesmo tempo que joga com as mesmas, criando uma experiência prazerosa através de um sistema de habilidades inovador.
 
 ### Objetivos Específicos:
 * Desenvolver as mecânicas do personagem jogável;
-* Implementar sistema de itens coletáveis;
 * Desenvolver habilidades que alteram as mecânicas do personagem;
 * Desenvolver inimigos que sirvam de obstáculo ao jogador;
 * Desenvolver o mapa do jogo;
@@ -32,9 +34,9 @@ Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estab
 * [RF 002] O personagem deve causar dano aos inimigos;
 * [RF 003] O personagem deve receber dano dos inimigos;
 * [RF 004] O personagem deve receber dano de obstáculos do cenário;
-* [RF 005] O personagem deve coletar itens;
+* [RF 005] O personagem deve aprender habilidades;
 * [RF 006] O personagem deve utilizar habilidades;
-* [RF 007] O jogador deve poder acessar um inventário para visualizar seus itens e habilidades;
+* [RF 007] O jogador deve poder acessar um inventário para visualizar suas habilidades;
 * [RF 008] O jogador deve poder salvar seu progresso atual;
 * [RF 009] O jogador deve poder continuar um jogo previamente salvo.
 
@@ -50,8 +52,7 @@ Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estab
 |Elaborar Diagrama de Classes/ER||X|||||||||
 |Definir Tecnologias||X|||||||||
 |Desenvolver Mecânicas|||X|X|||||||
-|Implementar Itens||||X|||||||
-|Desenvolver Habilidades|||||X|X|||||
+|Desenvolver Habilidades||||X|X||||||
 |Desenvolver Inimigos||||||X|X||||
 |Desenvolver Mapa||||||||X|X||
 |Implementar Testes|||||||||X|X|
