@@ -4,19 +4,18 @@
 * Discente: Felipe Schmalfuss Theil
 * Orientador: Dartagnan Dias de Farias
 
-### Introdução:
+### Introdução
 _Hollow_ é um jogo de ação-aventura do subgênero _Metroidvania_ que pretende oferecer uma experiência inovadora ao jogar com as convenções do gênero. _Hollow_ irá mostrar que até mesmo as características mais básicas dos jogos de ação-aventura podem ser consideradas _upgrades_. Controlando um personagem que inicialmente só pode se movimentar, o jogador irá descobrir conceitos como a "Gravidade", recebendo o poder de pular ao cair de um penhasco; ou a "Morte", recebendo o perigo de morrer apenas ao matar um inimigo. Dessa forma, _Hollow_ irá moldar o personagem não a partir de itens coletáveis, mas a partir das ações tomadas pelo jogador.
 
-### _Metroidvania_:
-O subgênero _Metroidvania_ passou a ser reconhecido com o lançamento de _Castlevania: Symphony of the Night_ para o PlayStation na década de 1990. Este jogo combinava o conceito e a estética da série _Castlevania_ com jogabilidade inspirada pelo jogo _Metroid_, lançado para o Nintendo Entertainment System na década de 1980. O jogador era convidado a explorar o mapa do jogo, enfrentar inimigos, descobrir segredos e adquirir habilidades que mudavam a maneira como se jogava com o personagem. Dessa forma, cria-se um _gameplay loop_ onde o jogador utiliza habilidades adquiridas em áreas futuras para adentrar áreas antes inacessíveis.
+* **_Metroidvania_**: O subgênero _Metroidvania_ passou a ser reconhecido com o lançamento de _Castlevania: Symphony of the Night_ para o PlayStation na década de 1990. Este jogo combinava o conceito e a estética da série _Castlevania_ com jogabilidade inspirada pelo jogo _Metroid_, lançado para o Nintendo Entertainment System na década de 1980. O jogador era convidado a explorar o mapa do jogo, enfrentar inimigos, descobrir segredos e adquirir habilidades que mudavam a maneira como se jogava com o personagem. Dessa forma, cria-se um _gameplay loop_ onde o jogador utiliza habilidades adquiridas em áreas futuras para adentrar áreas antes inacessíveis.
 
-### Motivação:
+### Motivação
 O mercado de games não carece de jogos do subgênero _Metroidvania_: temos como exemplos recentes os jogos _Ori and the Blind Forest_, de 2015, e _Hollow Knight_, de 2017. A motivação por trás de _Hollow_ é aproveitar-se dessa ressurgência do subgênero no mercado para inová-lo e continuar seu crescimento. Além disso, o mercado de jogos _indie_ está em alta, com novos lançamentos recebendo grande sucesso e aclamação crítica mesmo não possuindo ligações à grandes desenvolvedoras. Dessa forma, _Hollow_ pretende participar dessa onda de jogos, introduzindo novas ideias ao subgênero _Metroidvania_.
 
-### Objetivo Geral:
+### Objetivo Geral
 Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estabelecidas por seus predecessores ao mesmo tempo que joga com as mesmas, criando uma experiência prazerosa através de um sistema de habilidades inovador que baseia-se nas ações do jogador.
 
-### Objetivos Específicos:
+### Objetivos Específicos
 * Desenvolver as mecânicas do personagem jogável;
 * Desenvolver habilidades que alteram as mecânicas do personagem;
 * Desenvolver inimigos que sirvam de obstáculo ao jogador;
@@ -24,7 +23,7 @@ Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estab
 * Implementar arte para representar os elementos do jogo;
 * Implementar música e efeitos sonoros.
 
-### Requisitos Funcionais:
+### Requisitos Funcionais
 * [RF 001] O personagem deve possuir uma barra de vida;
 * [RF 002] O personagem deve causar dano aos inimigos;
 * [RF 003] O personagem deve receber dano dos inimigos;
@@ -35,12 +34,12 @@ Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estab
 * [RF 008] O jogador deve poder salvar seu progresso atual;
 * [RF 009] O jogador deve poder continuar um jogo previamente salvo.
 
-### Requisitos Não-Funcionais:
+### Requisitos Não-Funcionais
 * [RFN 001] O sistema deve ser desenvolvido utilizando a ferramenta _Unity_;
 * [RFN 002] O sistema deve estar disponível para o sistema operacional _Windows_;
 * [RFN 003] O sistema deve estar disponível para jogabilidade _single-player_.
 
-### Cronograma:
+### Cronograma
 |Etapa|Março|Abril|Maio|Junho|Julho|Agosto|Setembro|Outubro|Novembro|
 |-|-|-|-|-|-|-|-|-|-|
 |Elaborar Proposta|X|||||||||
