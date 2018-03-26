@@ -28,11 +28,10 @@ Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estab
 * [RF 002] O personagem deve causar dano aos inimigos;
 * [RF 003] O personagem deve receber dano dos inimigos;
 * [RF 004] O personagem deve receber dano de obstáculos do cenário;
-* [RF 005] O personagem deve aprender habilidades;
-* [RF 006] O personagem deve utilizar habilidades;
-* [RF 007] O jogador deve poder acessar um inventário para visualizar suas habilidades;
-* [RF 008] O jogador deve poder salvar seu progresso atual;
-* [RF 009] O jogador deve poder continuar um jogo previamente salvo.
+* [RF 005] O personagem deve adquirir habilidades a serem utilizadas ao longo do jogo;
+* [RF 006] O jogador deve poder acessar um inventário para visualizar suas habilidades;
+* [RF 007] O jogador deve poder salvar seu progresso atual;
+* [RF 008] O jogador deve poder continuar um jogo previamente salvo.
 
 ### Requisitos Não-Funcionais
 * [RFN 001] O sistema deve ser desenvolvido utilizando a ferramenta _Unity_;
