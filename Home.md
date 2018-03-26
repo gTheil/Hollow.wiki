@@ -10,16 +10,11 @@ _Hollow_ é um jogo de ação-aventura do subgênero _Metroidvania_ que pretende
 ### _Metroidvania_:
 O subgênero _Metroidvania_ passou a ser reconhecido com o lançamento de _Castlevania: Symphony of the Night_ para o PlayStation na década de 1990. Este jogo combinava o conceito e a estética da série _Castlevania_ com jogabilidade inspirada pelo jogo _Metroid_, lançado para o Nintendo Entertainment System na década de 1980. O jogador era convidado a explorar o mapa do jogo, enfrentar inimigos, descobrir segredos e adquirir habilidades que mudavam a maneira como se jogava com o personagem. Dessa forma, cria-se um _gameplay loop_ onde o jogador utiliza habilidades adquiridas em áreas futuras para adentrar áreas antes inacessíveis.
 
-### Referências:
-* _Metroid_ (Nintendo Entertainment System, 1987);
-* _Castlevania: Symphony of the Night_ (PlayStation, 1997);
-* _Bunny Must Die! Chelsea and the 7 Devils_ (Windows, 2006).
-
 ### Motivação:
-Esse sistema está sendo desenvolvido para as unidades curriculares Trabalho de Conclusão de Curso I e II do curso de Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia Senac Pelotas. A escolha foi feita pelo desafio de desenvolver um jogo pela primeira vez. O conceito do jogo foi escolhido para tentar desafiar as convenções do gênero _Metroidvania_.
+O mercado de games não carece de jogos do subgênero _Metroidvania_: temos como exemplos recentes os jogos _Ori and the Blind Forest_, de 2015, e _Hollow Knight_, de 2017. A motivação por trás de _Hollow_ é aproveitar-se dessa ressurgência do subgênero no mercado para inová-lo e continuar seu crescimento. Além disso, o mercado de jogos _indie_ está em alta, com novos lançamentos recebendo grande sucesso e aclamação crítica mesmo não possuindo ligações à grandes desenvolvedoras. Dessa forma, _Hollow_ pretende participar dessa onda de jogos, introduzindo novas ideias ao subgênero _Metroidvania_.
 
 ### Objetivo Geral:
-Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estabelecidas por seus predecessores ao mesmo tempo que joga com as mesmas, criando uma experiência prazerosa através de um sistema de habilidades inovador.
+Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estabelecidas por seus predecessores ao mesmo tempo que joga com as mesmas, criando uma experiência prazerosa através de um sistema de habilidades inovador que baseia-se nas ações do jogador.
 
 ### Objetivos Específicos:
 * Desenvolver as mecânicas do personagem jogável;
@@ -46,15 +41,15 @@ Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estab
 * [RFN 003] O sistema deve estar disponível para jogabilidade _single-player_.
 
 ### Cronograma:
-|Etapa|Março|Abril|Maio|Junho|Julho|Agosto|Setembro|Outubro|Novembro|Dezembro|
-|-|-|-|-|-|-|-|-|-|-|-|
-|Elaborar Proposta|X||||||||||
-|Elaborar Diagrama de Classes/ER||X|||||||||
-|Definir Tecnologias||X|||||||||
-|Desenvolver Mecânicas|||X|X|||||||
-|Desenvolver Habilidades||||X|X||||||
-|Desenvolver Inimigos||||||X|X||||
-|Desenvolver Mapa||||||||X|X||
-|Implementar Testes|||||||||X|X|
-|Implementar Arte||||||||||X|
-|Implementar Música/Efeitos Sonoros||||||||||X|
+|Etapa|Março|Abril|Maio|Junho|Julho|Agosto|Setembro|Outubro|Novembro|
+|-|-|-|-|-|-|-|-|-|-|
+|Elaborar Proposta|X|||||||||
+|Elaborar Diagrama de Classes/ER||X||||||||
+|Definir Tecnologias||X||||||||
+|Desenvolver Mecânicas|||X|X||||||
+|Desenvolver Habilidades||||X|X|||||
+|Desenvolver Inimigos|||||X|X||||
+|Desenvolver Mapa||||||X|X|||
+|Implementar Testes|||||||X|X||
+|Implementar Arte|||||||||X|
+|Implementar Música/Efeitos Sonoros|||||||||X|
