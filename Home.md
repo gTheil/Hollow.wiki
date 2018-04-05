@@ -35,8 +35,10 @@ Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estab
 
 ### Requisitos Não-Funcionais
 * [RFN 001] O sistema deve ser desenvolvido utilizando a ferramenta _Unity_;
-* [RFN 002] O sistema deve estar disponível para o sistema operacional _Windows_;
-* [RFN 003] O sistema deve estar disponível para jogabilidade _single-player_.
+* [RFN 002] O sistema deve estar disponível para jogabilidade _single-player_;
+* [RFN 003] O sistema requer sistema operacionai _Windows_ a partir da versão Vista SP1 para ser executado;
+* [RFN 004] O sistema requer placa de vídeo com suporte a DirectX 10 para ser executado;
+* [RFN 005] O sistema requer CPU com suporte ao conjunto de instruções SSE2 para ser executado.
 
 ### Cronograma
 |Etapa|Março|Abril|Maio|Junho|Julho|Agosto|Setembro|Outubro|Novembro|
