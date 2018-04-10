@@ -10,20 +10,26 @@ _Hollow_ é um jogo de plataforma 2D do subgênero _Metroidvania_ que pretende o
 * [**_Metroidvania_**](http://www.bichosgeeks.com/metroidvania/): O subgênero _Metroidvania_ passou a ser reconhecido com o lançamento de _Castlevania: Symphony of the Night_ para o PlayStation na década de 1990. Este jogo combinava o conceito e a temática da série _Castlevania_ com jogabilidade inspirada pelo jogo _Metroid_, lançado para o Nintendo Entertainment System na década de 1980. O jogador era convidado a explorar o mapa do jogo, enfrentar inimigos, descobrir segredos e adquirir novas habilidades. Dessa forma, criava-se um _gameplay loop_ onde o jogador utilizava habilidades adquiridas durante o jogo para adentrar novas áreas. _Hollow_ pretende basear-se em tal jogabilidade.
 
 ### Motivação
-O mercado de games não carece de jogos do subgênero _Metroidvania_: temos como exemplos recentes os jogos [_Ori and the Blind Forest_](https://www.orithegame.com/blind-forest/), de 2015, e [_Hollow Knight_](http://hollowknight.com/), de 2017. A motivação por trás de _Hollow_ é aproveitar-se dessa ressurgência do subgênero no mercado para inová-lo e continuar seu crescimento. Além disso, o mercado de [jogos _indies_](http://blog.playerid.com.br/o-que-sao-jogos-indies-e-vale-a-pena-investir-em-um/) está em alta, com novos lançamentos recebendo grande sucesso e aclamação crítica mesmo sem o apoio de grandes empresas. Desta forma, _Hollow_ pretende participar dessa onda de jogos, introduzindo novas ideias ao subgênero _Metroidvania_.
+O mercado de games não carece de jogos do subgênero _Metroidvania_: tem-se como exemplos recentes os jogos [_Ori and the Blind Forest_](https://www.orithegame.com/blind-forest/), de 2015, e [_Hollow Knight_](http://hollowknight.com/), de 2017. A motivação por trás de _Hollow_ é aproveitar-se dessa ressurgência do subgênero no mercado para inová-lo e continuar seu crescimento. Além disso, o mercado de [jogos _indies_](http://blog.playerid.com.br/o-que-sao-jogos-indies-e-vale-a-pena-investir-em-um/) está em alta, com novos lançamentos recebendo grande sucesso e aclamação crítica mesmo sem o apoio de grandes empresas. Desta forma, _Hollow_ pretende participar dessa onda de jogos, introduzindo novas ideias ao subgênero _Metroidvania_.
 
 ### Objetivo Geral
 Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estabelecidas por seus predecessores ao mesmo tempo que joga com as mesmas, criando uma experiência prazerosa através de um sistema de habilidades inovador que baseia-se nas ações do jogador.
 
 ### Objetivos Específicos
+Abaixo seguem os objetivos específicos do projeto:
+* Elaborar proposta do projeto;
+* Elaborar diagrama de classes do sistema;
+* Definir tecnologias a serem utilizadas;
 * Desenvolver as mecânicas do personagem jogável;
 * Desenvolver habilidades que alteram as mecânicas do personagem;
 * Desenvolver inimigos que sirvam de obstáculo ao jogador;
 * Desenvolver o mapa do jogo;
+* Desenvolver e implementar testes unitários;
 * Implementar arte para representar os elementos do jogo;
 * Implementar música e efeitos sonoros.
 
 ### Requisitos Funcionais
+Abaixo seguem os requisitos funcionais levantados para o projeto:
 * [RF 001] O personagem deve possuir uma barra de vida;
 * [RF 002] O personagem deve causar dano aos inimigos;
 * [RF 003] O personagem deve receber dano dos inimigos;
@@ -34,22 +40,19 @@ Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estab
 * [RF 008] O jogador deve poder continuar um jogo previamente salvo.
 
 ### Requisitos Não-Funcionais
-* [RFN 001] O sistema deve ser desenvolvido utilizando a ferramenta _Unity_;
-* [RFN 002] O sistema deve estar disponível para jogabilidade _single-player_;
-* [RFN 003] O sistema deve ser executável em sistemas operacionais _Windows_ a partir da versão Vista SP1;
-* [RFN 004] O sistema requer placa de vídeo com suporte a DirectX 10 para ser executado;
-* [RFN 005] O sistema requer CPU com suporte ao conjunto de instruções SSE2 para ser executado.
+Abaixo seguem os requisitos não-funcionais levantados para o projeto:
+* [RFN 001] O sistema deve estar disponível para jogabilidade _single-player_;
+* [RFN 002] O sistema deve ser executável em sistemas operacionais _Windows_ a partir da versão Vista SP1;
+* [RFN 003] O sistema requer placa de vídeo com suporte a DirectX 10 para ser executado;
+* [RFN 004] O sistema requer CPU com suporte ao conjunto de instruções SSE2 para ser executado.
+
+### Tecnologias
+* O sistema será desenvolvido utilizando a ferramenta _Unity_, versão 2017;
+* A linguagem de programação utilizada será C#.
 
 ### Cronograma
-|Etapa|Março|Abril|Maio|Junho|Julho|Agosto|Setembro|Outubro|Novembro|
-|-|-|-|-|-|-|-|-|-|-|
-|Elaborar Proposta|X|||||||||
-|Elaborar Diagrama de Classes||X||||||||
-|Definir Tecnologias||X||||||||
-|Desenvolver Mecânicas|||X|X||||||
-|Desenvolver Habilidades||||X|X|||||
-|Desenvolver Inimigos|||||X|X||||
-|Desenvolver Mapa||||||X|X|||
-|Implementar Testes|||||||X|X||
-|Finalizar Arte|||||||||X|
-|Finalizar Música/Efeitos Sonoros|||||||||X|
+![Cronograma](https://i.imgur.com/OGpwVKV.png)
+
+**Legenda**
+* X - Tarefa prevista;
+* O - Tarefa realizada.
