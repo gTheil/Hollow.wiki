@@ -3,6 +3,7 @@
 * Curso: Análise e Desenvolvimento de Sistemas
 * Discente: Felipe Schmalfuss Theil
 * Orientador: Dartagnan Dias de Farias
+* Co-orientador: Carlos Vinícius Rasch Alves
 
 ### Introdução
 _Hollow_ é um jogo de plataforma 2D do subgênero _Metroidvania_ que pretende oferecer uma experiência inovadora ao jogar com as convenções do gênero. Ao controlar um personagem que inicialmente apenas se movimentar, em um cenário 2D de temática minimalista, o jogador irá descobrir conceitos como a "Gravidade", recebendo o poder de pular ao cair de um penhasco; ou a "Morte", recebendo o perigo de morrer ao matar um inimigo. Dessa forma, _Hollow_ irá moldar o personagem não a partir de itens coletáveis, mas a partir das ações tomadas pelo jogador.
@@ -52,7 +53,7 @@ Abaixo seguem as tecnologias que serão utilizadas no desenvolvimento do sistema
 * A linguagem de programação utilizada será C#.
 
 ### Cronograma
-![Cronograma](https://i.imgur.com/9vkFa6I.png)
+![Cronograma](https://i.imgur.com/QYSeKVO.png)
 
 ### Legenda
 Abaixo segue a legenda do cronograma:
