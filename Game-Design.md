@@ -1,51 +1,58 @@
-A seguir serão mostrados e explicados os diagramas de Game Design elaborados para o jogo _Hollow_. Estes diagramas servem para facilitar a visualização dos principais elementos do jogo com os quais o jogador irá interagir.
-
 ## Game Design 01 - Tela de Jogo
+![GD1 - Tela de Jogo](https://i.imgur.com/bBVOOx3.png)
 
-Personagem: o personagem principal do jogo, controlado pelo jogador;
+* Barra de Status: a barra de status do personagem, demonstrando seus recursos atuais e totais.
 
-Inimigo: um exemplo de inimigo encontrado no cenário do jogo, servindo de obstáculo ao jogador;
+* Personagem: o personagem principal do jogo, controlado pelo jogador;
 
-Item: um exemplo de item no cenário do jogo, coletado pelo jogador e servindo para aumentar ou recuperar seus recursos;
+* Inimigo: um exemplo de inimigo encontrado no cenário do jogo, servindo de obstáculo ao jogador;
 
-Barra de Status: a barra de status do personagem, demonstrando seus recursos atuais e totais.
+* Item: um exemplo de item no cenário do jogo, coletado pelo jogador e servindo para recuperar seus recursos;
 
 ## Game Design 02 - Barra de Status
+![GD2 - Barra de Status](https://i.imgur.com/KRlH3aa.png)
 
-Vida Atual e Total: exibe os valores atuais e totais de vida do personagem. O valor total de vida pode ser aumentado durante o jogo, e o atual pode ser recuperado ao coletar um item de Recuperação de Vida. O valor atual de vida é diminuído ao personagem receber dano, e, se chegar a zero, o personagem morre e retorna ao último local onde salvou o jogo;
+* Valor atual e total de vida: exibe os valores atuais e totais de vida do personagem. O valor total de vida pode ser aumentado durante o jogo, e o atual pode ser recuperado ao coletar uma poção de vida. O valor atual de vida é diminuído ao personagem receber dano, e, se chegar a zero, o personagem morre e retorna ao início ou ao último local onde salvou o jogo;
 
-Mana Atual e Total: exibe os valores atuais e totais de mana do personagem. O valor total de mana pode ser aumentado durante o jogo, e o atual pode ser recuperado ao coletar um item de Recuperação de Mana. O valor atual de mana é diminuído ao personagem utilizar uma magia, e, se for menor que o custo de mana da magia selecionada, a mesma não poderá ser utilizada;
+* Valor atual e total de mana: exibe os valores atuais e totais de mana do personagem. O valor total de mana pode ser aumentado durante o jogo, e o atual pode ser recuperado ao coletar uma poção de mana. O valor atual de mana é diminuído ao personagem utilizar uma magia, e, se for menor que o custo de mana da magia selecionada, a mesma não poderá ser utilizada;
 
-Ouro Total: exibe o valor total de ouro acumulado pelo personagem durante o jogo. Ouro é recebido ao matar inimigos e pode ser utilizado durante o jogo para aumentar os recursos máximos do personagem e adquirir melhorias às suas habilidades e magias.
+* Quantidade de Ouro: exibe o valor total de ouro acumulado pelo personagem durante o jogo. Ouro é recebido ao matar inimigos e pode ser utilizado durante o jogo para aumentar os recursos máximos do personagem e adquirir melhorias às suas habilidades e magias.
 
 ## Game Design 03 - Personagem
+![GD3 - Personagem](https://i.imgur.com/tPOGssw.png)
 
-Movimento: o personagem move-se no plano horizontal, em uma velocidade específica, ao ser controlado pelo jogador;
+* Mover-se: o personagem move-se no plano horizontal, em uma velocidade específica, ao ser controlado pelo jogador;
 
-Habilidade: o personagem é capaz de aprender e guardar habilidades em certos pontos do jogo. Estas habilidades estão listadas em uma tela de Menu de Habilidades, e estão sempre ativas e disponíveis ao jogador. O personagem recebe habilidades ao entrar em contato com conceitos relacionados a elas: por exemplo, ele recebe a habilidade de Pulo ao cair de uma plataforma, e a habilidade de Ataque ao sofrer dano de um inimigo;
+* Pular: o personagem pode realizar um pulo ao comando do jogador, movendo-se no plano vertical;
 
-Pulo: o personagem pode realizar um pulo ao comando do jogador, movendo-se no plano vertical;
+* Atacar: o personagem pode realizar um ataque ao comando do jogador. Este ataque varia conforme o jogador progride no jogo, porém ele segue o padrão de ser um breve ataque horizontal de curta distância. Inimigos recebem dano ao entrar em contato com o ataque do jogador;
 
-Ataque: o personagem pode realizar um ataque ao comando do jogador. Este ataque varia conforme o jogador progride no jogo, porém ele segue o padrão de ser um breve ataque horizontal de curta distância. Inimigos recebem dano ao entrar em contato com o ataque do jogador;
+* Causar e receber dano: o personagem causa dano aos inimigos, diminuindo suas vidas, utilizando seu ataque e algumas magias. Da mesma forma, o personagem recebe dano dos ataques de inimigos e alguns obstáculos do cenário, tendo sua vida diminuída. Se sua vida chegar a zero, o personagem morre;
 
-Magia: o personagem é capaz de aprender e guardar magias ao ser atingindo por elas durante o jogo: por exemplo, ele aprenderá a magia Bola de Fogo ao ser atingido, pela primeira vez, por uma bola de fogo lançada por um inimigo. Estas magias estão listadas em uma tela de Menu de Magias, e devem ser selecionadas para serem utilizadas pelo jogador. Apenas uma magia pode ser selecionada e, consequentemente, utilizada por vez. Além disso, cada magia tem seu custo de Mana específico.
+* Morrer: ao morrer, o jogador perde o controle do personagem por alguns instantes e após isso retorna ao início do jogo, ou ao ponto do jogo em que estava quando salvou o jogo pela última vez;
+
+* Aprender e usar habilidades: o personagem é capaz de aprender e guardar habilidades em certos pontos do jogo. Estas habilidades estão listadas em uma tela de Menu de Habilidades, e estão sempre ativas e disponíveis ao jogador. O personagem recebe habilidades ao entrar em contato com conceitos relacionados a elas: por exemplo, ele recebe a habilidade de Pulo ao cair de uma plataforma, e a habilidade de Ataque ao sofrer dano de um inimigo;
+
+* Aprender e usar magias: o personagem é capaz de aprender e guardar magias ao ser atingindo por elas durante o jogo: por exemplo, ele aprenderá a magia Bola de Fogo ao ser atingido, pela primeira vez, por uma bola de fogo lançada por um inimigo. Estas magias estão listadas em uma tela de Menu de Magias, e devem ser selecionadas para serem utilizadas pelo jogador. Apenas uma magia pode ser selecionada e, consequentemente, utilizada por vez. Além disso, cada magia tem seu custo de mana específico.
 
 ## Game Design 04 - Inimigo
+![GD4 - Inimigo](https://i.imgur.com/pzyhntr.png)
 
-Movimento: os inimigos do jogo movem-se de forma padrão definida por sua inteligência artificial: ou seja, eles irão se mover sempre nas mesmas direções e velocidades até o personagem entrar em seu campo de detecção;
+* Mover-se: certos tipos de inimigos movem-se em direções, velocidades e intervalos fixos;
 
-Detecção: cada tipo de inimigo possui seu próprio campo de detecção de variadas formas e tamanhos. Ao personagem entrar dentro deste campo, o inimigo abandonará seu movimento padrão e perseguirá o personagem;
+* Detectar o personagem: certos tipos de inimigos possuem um campo de detecção. Ao personagem entrar dentro deste campo, o inimigo perseguirá o personagem até que ele saia de seu campo de detecção;
 
-Dano (Contato): os inimigos do jogo causaram dano ao personagem ao colidirem com o mesmo;
+* Atacar: certos tipos de inimigos possuem a capacidade de realizar ataques para causar dano ao jogador. Os tipos de ataque variam entre os tipos inimigos;
 
-Ataque: alguns inimigos do jogo possuem a capacidade de realizar um ataque para causar dano ao jogador sem entrar em contato com o mesmo. Os tipos de ataque variam entre os inimigos;
+* Causar e receber dano: a maioria dos inimigos, até mesmo aqueles incapazes de atacar, causarão dano ao personagem se entrarem em contato com o mesmo, diminuindo sua vida. Da mesma forma, recebem dano dos ataques e algumas magias do personagem, tendo suas vidas diminuídas. Ao sua vida chegar a zero, um inimigo morrerá;
 
-Drop de Item: há uma chance dos inimigos do jogo, ao morrerem, deixarem para trás itens para o jogador coletar.
+* Morrer: quando um inimigo morre, ele simplesmente desaparece do cenário;
+
+* Deixar itens para trás: há uma chance dos inimigos, ao morrerem, deixarem para trás itens para o jogador coletar.
 
 ## Game Design 05 - Item
+![GD5 - Item](https://i.imgur.com/VweeIx6.png)
 
-Recuperação de Vida: um item com chance de ser deixado para trás na morte de um inimigo. Aumenta o valor atual de vida do personagem se o mesmo for inferior ao seu valor total de vida;
+* Poção de vida: aumenta o valor atual de vida do personagem se o mesmo for inferior ao seu valor total de vida;
 
-Recuperação de Mana: um item com chance de ser deixado para trás na morte de um inimigo. Aumenta o valor atual de mana do personagem se o mesmo for inferior ao seu valor total de mana;
-
-Coleta: os itens do jogo são coletados ao personagem entrar em contato com eles. Ao serem coletados, desaparecem do cenário.
+* Poção de mana: aumenta o valor atual de mana do personagem se o mesmo for inferior ao seu valor total de mana.
