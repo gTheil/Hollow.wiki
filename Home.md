@@ -52,6 +52,10 @@ Abaixo seguem as tecnologias que serão utilizadas no desenvolvimento do sistema
 * O sistema será desenvolvido utilizando a ferramenta _Unity_, versão 2017;
 * A linguagem de programação utilizada será C#.
 
+### Diagramas de Game Design
+Abaixo segue um link para a página onde são exibidos e explicados os diagramas de Game Design elaborados para o projeto:
+* [Game Design](https://github.com/gTheil/Hollow/wiki/Game-Design)
+
 ### Cronograma
 ![Cronograma](https://i.imgur.com/QYSeKVO.png)
 
