@@ -1,3 +1,6 @@
+# Diagramas de Game Design
+Os seguintes diagramas servirão para exemplificar e facilitar a visualização dos principais elementos do jogo com os quais o jogador irá interagir.
+
 ## Game Design 01 - Tela de Jogo
 ![GD1 - Tela de Jogo](https://i.imgur.com/bBVOOx3.png)
 
