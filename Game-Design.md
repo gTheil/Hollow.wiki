@@ -15,9 +15,9 @@ Os seguintes diagramas servirão para exemplificar e facilitar a visualização 
 ## Game Design 02 - Barra de Status
 ![GD2 - Barra de Status](https://i.imgur.com/KRlH3aa.png)
 
-* Valor atual e total de vida: exibe os valores atuais e totais de vida do personagem. O valor total de vida pode ser aumentado durante o jogo, e o atual pode ser recuperado ao coletar uma poção de vida. O valor atual de vida é diminuído ao personagem receber dano, e, se chegar a zero, o personagem morre e retorna ao início ou ao último local onde salvou o jogo;
+* Valor atual e total de vida: exibe os valores atuais e totais de vida do personagem. O valor total de vida pode ser aumentado durante o jogo, e o atual pode ser recuperado ao personagem utilizar uma poção de vida. O valor atual de vida é diminuído ao personagem receber dano, e, se chegar a zero, o personagem morre e retorna ao início ou ao último local onde salvou o jogo;
 
-* Valor atual e total de mana: exibe os valores atuais e totais de mana do personagem. O valor total de mana pode ser aumentado durante o jogo, e o atual pode ser recuperado ao coletar uma poção de mana. O valor atual de mana é diminuído ao personagem utilizar uma magia, e, se for menor que o custo de mana da magia selecionada, a mesma não poderá ser utilizada;
+* Valor atual e total de mana: exibe os valores atuais e totais de mana do personagem. O valor total de mana pode ser aumentado durante o jogo, e o atual pode ser recuperado ao personagem utilizar uma poção de mana. O valor atual de mana é diminuído ao personagem utilizar uma magia, e, se for menor que o custo de mana da magia selecionada, a mesma não poderá ser utilizada;
 
 * Quantidade de Ouro: exibe o valor total de ouro acumulado pelo personagem durante o jogo. Ouro é recebido ao matar inimigos e pode ser utilizado durante o jogo para aumentar os recursos máximos do personagem e adquirir melhorias às suas habilidades e magias.
 
