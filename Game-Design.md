@@ -2,7 +2,7 @@
 Os seguintes diagramas servirão para exemplificar e facilitar a visualização dos principais elementos do jogo com os quais o jogador irá interagir.
 
 ## Game Design 01 - Tela de Jogo
-![GD1 - Tela de Jogo](https://i.imgur.com/bBVOOx3.png)
+![GD1 - Tela de Jogo](https://image.ibb.co/ezAm6J/Capturar1.png)
 
 * Barra de Status: a barra de status do personagem, demonstrando seus recursos atuais e totais.
 
@@ -13,16 +13,18 @@ Os seguintes diagramas servirão para exemplificar e facilitar a visualização 
 * Item: um exemplo de item no cenário do jogo, coletado pelo jogador e servindo para recuperar seus recursos;
 
 ## Game Design 02 - Barra de Status
-![GD2 - Barra de Status](https://i.imgur.com/KRlH3aa.png)
+![GD2 - Barra de Status](https://image.ibb.co/cRov0d/Capturar2.png)
 
 * Valor atual e total de vida: exibe os valores atuais e totais de vida do personagem. O valor total de vida pode ser aumentado durante o jogo, e o atual pode ser recuperado ao personagem utilizar uma poção de vida. O valor atual de vida é diminuído ao personagem receber dano, e, se chegar a zero, o personagem morre e retorna ao início ou ao último local onde salvou o jogo;
 
 * Valor atual e total de mana: exibe os valores atuais e totais de mana do personagem. O valor total de mana pode ser aumentado durante o jogo, e o atual pode ser recuperado ao personagem utilizar uma poção de mana. O valor atual de mana é diminuído ao personagem utilizar uma magia, e, se for menor que o custo de mana da magia selecionada, a mesma não poderá ser utilizada;
 
-* Quantidade de Ouro: exibe o valor total de ouro acumulado pelo personagem durante o jogo. Ouro é recebido ao matar inimigos e pode ser utilizado durante o jogo para aumentar os recursos máximos do personagem e adquirir melhorias às suas habilidades e magias.
+* Quantidade de Ouro: exibe o valor total de ouro acumulado pelo personagem durante o jogo. Ouro é recebido ao matar inimigos e pode ser utilizado durante o jogo para aumentar os recursos máximos do personagem e adquirir melhorias às suas habilidades e magias;
+
+* Item Selecionado: exibe o item atualmente selecionado pelo jogador. O jogador pode visualizar seus itens coletados na Tela de Menu de Itens, e subsequentemente selecionar um para uso rápido. O item selecionado é exibido na barra de status e pode ser utilizado pelo jogador quando ele desejar através de um comando específico.
 
 ## Game Design 03 - Personagem
-![GD3 - Personagem](https://i.imgur.com/tPOGssw.png)
+![GD3 - Personagem](https://image.ibb.co/fH6hfd/Capturar3.png)
 
 * Mover-se: o personagem move-se no plano horizontal, em uma velocidade específica, ao ser controlado pelo jogador;
 
@@ -39,7 +41,7 @@ Os seguintes diagramas servirão para exemplificar e facilitar a visualização 
 * Aprender e usar magias: o personagem é capaz de aprender e guardar magias ao ser atingindo por elas durante o jogo: por exemplo, ele aprenderá a magia Bola de Fogo ao ser atingido, pela primeira vez, por uma bola de fogo lançada por um inimigo. Estas magias estão listadas em uma tela de Menu de Magias, e devem ser selecionadas para serem utilizadas pelo jogador. Apenas uma magia pode ser selecionada e, consequentemente, utilizada por vez. Além disso, cada magia tem seu custo de mana específico.
 
 ## Game Design 04 - Inimigo
-![GD4 - Inimigo](https://i.imgur.com/pzyhntr.png)
+![GD4 - Inimigo](https://image.ibb.co/eXLVYy/Capturar4.png)
 
 * Mover-se: certos tipos de inimigos movem-se em direções, velocidades e intervalos fixos;
 
@@ -54,7 +56,7 @@ Os seguintes diagramas servirão para exemplificar e facilitar a visualização 
 * Deixar itens para trás: há uma chance dos inimigos, ao morrerem, deixarem para trás itens para o jogador coletar.
 
 ## Game Design 05 - Item
-![GD5 - Item](https://i.imgur.com/VweeIx6.png)
+![GD5 - Item](https://image.ibb.co/jKOjty/Capturar5.png)
 
 * Poção de vida: aumenta o valor atual de vida do personagem se o mesmo for inferior ao seu valor total de vida;
 
