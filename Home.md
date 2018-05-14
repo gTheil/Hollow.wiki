@@ -17,47 +17,53 @@ O mercado de games não carece de jogos do subgênero _Metroidvania_: tem-se com
 Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estabelecidas por seus predecessores ao mesmo tempo que joga com as mesmas, criando uma experiência prazerosa através de um sistema de habilidades inovador que baseia-se nas ações do jogador.
 
 ### Objetivos Específicos
-Abaixo seguem os objetivos específicos necessários para a realização do projeto:
-* Elaborar proposta do projeto;
+Abaixo seguem os objetivos específicos necessários para o desenvolvimento do jogo:
+* Elaborar proposta do jogo;
 * Definir tecnologias a serem utilizadas;
-* Elaborar diagramas do sistema;
+* Elaborar diagramas do jogo;
 * Desenvolver as mecânicas do personagem jogável;
-* Desenvolver habilidades que alteram as mecânicas do personagem;
 * Desenvolver inimigos que sirvam de obstáculo ao jogador;
-* Desenvolver o mapa do jogo;
+* Desenvolver habilidades que alteram as mecânicas do personagem;
+* Desenvolver magias para uso pelo personagem;
+* Desenvolver o mapa do jogo, o qual o personagem deve explorar;
 * Implementar arte para representar os elementos do jogo;
-* Implementar áudio (música e efeitos sonoros).
+* Implementar áudio (música e efeitos sonoros);
+* Escrever o documento de Game Design, detalhando todos os aspectos da criação e documentação do jogo.
 
 ### Requisitos Funcionais
-Abaixo seguem os requisitos funcionais levantados para o projeto:
-* [RF 001] O personagem deve possuir uma barra de vida;
-* [RF 002] O personagem deve causar dano aos inimigos;
-* [RF 003] O personagem deve receber dano dos inimigos;
-* [RF 004] O personagem deve receber dano de obstáculos do cenário;
-* [RF 005] O personagem deve possuir uma barra de mana, recurso consumido na utilização de habilidades;
-* [RF 006] O personagem deve adquirir habilidades a serem utilizadas ao longo do jogo;
-* [RF 007] O jogador deve poder acessar um inventário para visualizar e selecionar suas habilidades;
-* [RF 008] O jogador deve poder salvar seu progresso atual;
-* [RF 009] O jogador deve poder continuar um jogo previamente salvo.
+Abaixo seguem os requisitos funcionais levantados para o jogo:
+* [RF 001] O personagem deve possuir uma quantidade de pontos de vida;
+* [RF 002] O personagem deve possuir uma quantidade de pontos de mana;
+* [RF 003] O personagem deve possuir uma quantidade de ouro;
+* [RF 004] O personagem deve causar dano aos inimigos;
+* [RF 005] O personagem deve receber dano dos inimigos e obstáculos do jogo;
+* [RF 006] O personagem deve adquirir habilidades, magias e itens a serem utilizados durante o jogo;
+* [RF 007] O jogador deve poder acessar um menu onde irá visualizar seus recursos, habilidades, magias e itens;
+* [RF 008] O jogador deve poder selecionar as magias e itens que deseja utilizar;
+* [RF 009] O jogador deve poder acessar um menu onde irá visualizar e adquirir melhorias para seus recursos, habilidades e magias;
+* [RF 010] O jogador deve poder salvar seu progresso atual;
+* [RF 011] O jogador deve poder continuar um jogo previamente salvo.
 
 ### Requisitos Não-Funcionais
-Abaixo seguem os requisitos não-funcionais levantados para o projeto:
-* [RFN 001] O sistema deve estar disponível para jogabilidade _single-player_;
-* [RFN 002] O sistema deve ser executável em sistemas operacionais _Windows_ a partir da versão Vista SP1;
-* [RFN 003] O sistema requer placa de vídeo com suporte a DirectX 10 para ser executado;
-* [RFN 004] O sistema requer CPU com suporte ao conjunto de instruções SSE2 para ser executado.
-
-### Tecnologias
-Abaixo seguem as tecnologias que serão utilizadas no desenvolvimento do sistema:
-* O sistema será desenvolvido utilizando a ferramenta _Unity_, versão 2017;
-* A linguagem de programação utilizada será C#.
+Abaixo seguem os requisitos não-funcionais levantados para o jogo:
+* [RFN 001] O jogo deve estar disponível para o modo de jogo _single-player_;
+* [RFN 002] O jogo deve ser executável em sistemas operacionais _Windows_ a partir da versão Vista SP1;
+* [RFN 003] O jogo requer placa de vídeo com suporte a DirectX 10 para ser executado;
+* [RFN 004] O jogo requer CPU com suporte ao conjunto de instruções SSE2 para ser executado.
 
 ### Diagramas de Game Design
-Abaixo segue um link para a página onde são exibidos e explicados os diagramas de Game Design elaborados para o projeto:
+Abaixo segue um link para a página onde são exibidos e explicados os diagramas de Game Design elaborados para o jogo:
 * [Game Design](https://github.com/gTheil/Hollow/wiki/Game-Design)
 
+### Tecnologias
+Abaixo seguem as tecnologias que serão utilizadas no desenvolvimento do jogo:
+* O jogo será desenvolvido utilizando a ferramenta _Unity_, versão 2017;
+* A linguagem de programação utilizada será C#.
+
+![Unity](https://image.ibb.co/h7SD3y/unity.png)![C#](https://image.ibb.co/nOKbOy/download.png)
+
 ### Cronograma
-![Cronograma](https://i.imgur.com/QYSeKVO.png)
+![Cronograma](https://image.ibb.co/nvcuty/cronograma_tcc.png)
 
 ### Legenda
 Abaixo segue a legenda do cronograma:
