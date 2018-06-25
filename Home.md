@@ -8,10 +8,12 @@
 ### Introdução
 _Hollow_ é um jogo de plataforma 2D do subgênero _Metroidvania_ que pretende oferecer uma experiência inovadora ao jogar com as convenções do gênero. Ao controlar um personagem que inicialmente apenas se movimentar, em um cenário 2D de temática minimalista, o jogador irá descobrir conceitos como a "Gravidade", recebendo o poder de pular ao cair de um penhasco; ou a "Morte", recebendo o perigo de morrer ao matar um inimigo. Dessa forma, _Hollow_ irá moldar o personagem não a partir de itens coletáveis, mas a partir das ações tomadas pelo jogador.
 
-* [**_Metroidvania_**](http://www.bichosgeeks.com/metroidvania/): O subgênero _Metroidvania_ passou a ser reconhecido com o lançamento de _Castlevania: Symphony of the Night_ para o PlayStation na década de 1990. Este jogo combinava o conceito e a temática da série _Castlevania_ com jogabilidade inspirada pelo jogo _Metroid_, lançado para o Nintendo Entertainment System na década de 1980. O jogador era convidado a explorar o mapa do jogo, enfrentar inimigos, descobrir segredos e adquirir novas habilidades. Dessa forma, criava-se um _gameplay loop_ onde o jogador utilizava habilidades adquiridas durante o jogo para adentrar novas áreas. _Hollow_ pretende basear-se em tal jogabilidade.
+### Referencial Teórico
+* **Mercado:** _Metroidvania_[1] é um subgênero do gênero ação-aventura de games. O termo, cuja origem não é clara[2], é um amálgama dos títulos _Metroid_ e _Castlevania_, pois são considerados jogos deste subgênero aqueles que possuem características de jogabilidade similares àquelas compartilhadas entre os jogos _Metroid_, lançado para o _Nintendo Entertainment System_ em 1986[3] e _Castlevania: Symphony of the Night_, lançado para o _PlayStation_ em 1997;[4]
+* [**Sistemas Similares:**](https://github.com/gTheil/Hollow/wiki/Sistemas-Similares) acesso à página de comparação entre sistemas similares a este.
 
 ### Motivação
-O mercado de games não carece de jogos do subgênero _Metroidvania_: tem-se como exemplos recentes os jogos [_Ori and the Blind Forest_](https://www.orithegame.com/blind-forest/), de 2015, e [_Hollow Knight_](http://hollowknight.com/), de 2017. A motivação por trás de _Hollow_ é aproveitar-se dessa ressurgência do subgênero no mercado para inová-lo e continuar seu crescimento. Além disso, o mercado de [jogos _indies_](http://blog.playerid.com.br/o-que-sao-jogos-indies-e-vale-a-pena-investir-em-um/) está em alta, com novos lançamentos recebendo grande sucesso e aclamação crítica mesmo sem o apoio de grandes empresas. Desta forma, _Hollow_ pretende participar dessa onda de jogos, introduzindo novas ideias ao subgênero _Metroidvania_.
+O subgênero _Metroidvania_ tem visto uma ressurgência nos últimos anos devido ao mercado de jogos independentes.[5] O objetivo de Hollow é aproveitar-se dessa ressurgência para encontrar espaço no mercado de games e introduzir novos conceitos ao subgênero Metroidvania.
 
 ### Objetivo Geral
 Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estabelecidas por seus predecessores ao mesmo tempo que joga com as mesmas, criando uma experiência prazerosa através de um sistema de habilidades inovador que baseia-se nas ações do jogador.
@@ -70,3 +72,11 @@ Abaixo segue a legenda do cronograma:
 * X - Tarefa prevista;
 * O - Tarefa em andamento;
 * V - Tarefa realizada.
+
+### Referências
+Abaixo seguem as referências utilizadas no desenvolvimento deste relatório:
+* 1. NUTT, Christian. The undying allure of the Metroidvania (Gamasutra, 13 de Fevereiro de 2015, https://www.gamasutra.com/view/news/236410/The_undying_allure_of_the_Metroidvania.php);
+* 2. Metroidvania (https://en.wikipedia.org/wiki/Metroidvania#History, acesso em 25/06/18 às 10:23);
+* 3. Metroid (video game) (https://en.wikipedia.org/wiki/Metroid_(video_game), acesso em 25/06/18 às 10:25);
+* 4. Castlevania: Symphony of the Night (https://en.wikipedia.org/wiki/Castlevania:_Symphony_of_the_Night, acesso em 25/06/18 às 10:27);
+* 5. VALENS, Ana. Castlevania & Its Influence on Modern Indie Gaming (Den of Geek, 27 de Setembro de 2016, http://www.denofgeek.com/us/games/castlevania/258691/castlevania-its-influence-on-modern-indie-gaming).
