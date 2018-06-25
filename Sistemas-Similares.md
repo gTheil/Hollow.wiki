@@ -1,1 +1,1 @@
-bleh
+Abaixo segue uma comparação entre dois jogos do subgênero _Metroidvania_: _Metroid_ e _Castlevania: Symphony of the Night_, e _Hollow_, o jogo em desenvolvimento.
