@@ -84,7 +84,7 @@ Abaixo seguem as tecnologias que serão utilizadas no desenvolvimento do jogo:
 ![Unity](https://image.ibb.co/h7SD3y/unity.png)![C#](https://image.ibb.co/nOKbOy/download.png)
 
 ## Cronograma
-![Cronograma](https://image.ibb.co/nvcuty/cronograma_tcc.png)
+![Cronograma](https://i.imgur.com/obZz9cg.png)
 
 ### Legenda
 Abaixo segue a legenda do cronograma:
