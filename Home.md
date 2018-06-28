@@ -33,7 +33,23 @@ _Metroidvania_ é um subgênero do gênero ação-aventura de games. O termo, cu
 
 ### Sistemas Similares
 
-x
+**_Super Metroid_**: lançado para o _Super Nintendo Entertainment System_ em 1994, este jogo de plataforma ação-aventura faz o jogador viver o papel de Samus Aran, caçadora de recompensas intergalática, em sua terceira aventura. Sua jogabilidade gera em torno da exploração do planeta abandonada Zebes, desconhecido à personagem. Durante o jogo, Samus deve procurar por _upgrades_ para o seu arsenal robótico: novos tipos de disparo laser, mísseis, entre outros. Estes itens são encontrados em salas espalhadas pelo mundo, alguns secretos, outros obrigatórios para a conclusão do jogo.
+
+Um ponto importante a ser destacado é que alguns desses itens e _upgrades_ tinham funcionalidade dupla: eram usados tanto para auxiliar na exploração do mundo como no combate contra os inimigos. Por exemplo, temos o _Ice Beam_ (raio de gelo): com ele, Samus pode congelar certos inimigos, o que a ajuda no combate, mas também permite que ela use-os como plataformas sólidas, permitindo que ela chegue em áreas antes inacessíveis.
+
+O jogo põe grande ênfase na exploração do mundo, mas também tem grande cuidado ao construir sua atmosfera: Zebes é um planeta desolado, destituído de vida humana, e a personagem está sozinha em sua exploração.
+
+**_Castlevania: Symphony of the Night_**: lançado para o _PlayStation_ em 1997, este jogo RPG de plataforma ação-aventura conta a história de Alucard, filho de Dracula, desde seu despertar à sua exploração do castelo de Dracula com o intuito de impedir que seu pai seja ressuscitado e retorne ao mundo. Da mesma forma que a protagonista de _Super Metroid_, Alucard encontra novas armas durante sua exploração, porém os sistemas utilizados são diferentes: em _Super Metroid_, o jogador tem um menu de interação limitada onde ele pode escolher equipar e desequipar os _upgrades_ de Samus; em _Symphony of the Night_, o sistema é típico de jogos RPG, onde o personagem possui um nível próprio, pontos de experiência adquiridos ao enfrentar inimigos que o causam a subir de nível e aumentar seus atributos, um inventário onde inúmeras armas, peças de armadura e acessórios encontrados no jogo podem ser equipados em diversas combinações, cada um com seus próprios bônus de atributos e efeitos especiais.
+
+Da mesma forma, ainda há a aquisição de habilidades que mudem a maneira como o personagem se comporta: Alucard pode encontrar relíquias que permitem sua transformação em um morcego, um lobo e até mesmo uma nuvem de névoa. Estas transformações o auxiliam na exploração do castelo: o morcego pode voar para chegar a alturas normalmente inacessíveis, o lobo tem velocidade e distância horizontal de pulo incomparáveis, e a nuvem de névoa pode passar por paredes sólidas.
+
+O jogo foca na exploração do castelo ao mesmo tempo que encanta o jogador com um cenário extremamente detalhado e graficamente excepcional.
+
+**_Hollow_**: o jogo em desenvolvimento, _Hollow_, foca no sistema de aquisição de habilidades. Enquanto Samus e Alucard encontram novas armas e relíquias espalhadas por seus jogos, o protagonista de _Hollow_ é moldado somente pelas ações do jogador. Até mesmo as mecânicas mais básicas dos jogos de plataforma são habilidades a serem adquiridas: o personagem inicialmente pode apenas se movimentar, nem mesmo pular. Ao sofrer dano de um inimigo, o personagem absorve o conceito da violência, ganhando a capacidade de atacar; ao mesmo tempo, absorve o conceito da morte ao usar violência para matar um inimigo, ganhando o perigo de morrer.
+
+Esse sistema de habilidades foi pensado e posto em prática com o intuito de desafiar as convenções do subgênero _Metroidvania_ e possibilitar diversas experiências, dependendo das ações do jogador, durante o jogo. Itens serão escondidos em lugares que o jogador só poderá acessar se não puder morrer, por exemplo: mas para isso, o jogador não poderá matar nenhum inimigo, forçando-o a encontrar outra maneira de jogar o jogo se ele deseja tais itens secretos.
+
+_Hollow_ pretende expandir esta ideia de absorção de conceitos do personagem com sua narrativa: o personagem é um ser desconhecido até a si próprio, desprovido de conhecimento ou habilidades. Cabe a ele explorar seus arredores e descobrir os segredos do mundo e de seu nascimento.
 
 ## Requisitos Funcionais
 Abaixo seguem os requisitos funcionais levantados para o jogo:
@@ -88,3 +104,5 @@ Metroidvania. Disponível em: https://en.wikipedia.org/wiki/Metroidvania#History
 Metroid (video game). Disponível em: https://en.wikipedia.org/wiki/Metroid_(video_game), acesso em: 25/06/18
 
 Castlevania: Symphony of the Night. Disponível em: https://en.wikipedia.org/wiki/Castlevania:_Symphony_of_the_Night, acesso em: 25/06/18.
+
+Super Metroid. Disponível em: https://en.wikipedia.org/wiki/Super_Metroid, acesso em: 27/06/18.
