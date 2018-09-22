@@ -63,7 +63,7 @@ Abaixo seguem os requisitos funcionais levantados para o jogo:
 * [RF 006] O personagem deve adquirir habilidades, magias e itens a serem utilizados durante o jogo;
 * [RF 007] O jogador deve poder acessar um menu onde irá visualizar seus recursos, habilidades, magias e itens;
 * [RF 008] O jogador deve poder selecionar as magias e itens que deseja utilizar;
-* [RF 009] O jogador deve poder acessar um menu onde irá visualizar e adquirir melhorias para seus recursos, habilidades e magias;
+* [RF 009] O jogador deve poder acessar um menu onde irá visualizar e adquirir melhorias para suas habilidades;
 * [RF 010] O jogador deve poder salvar seu progresso atual;
 * [RF 011] O jogador deve poder continuar um jogo previamente salvo.
 
