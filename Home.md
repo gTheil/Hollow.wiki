@@ -8,8 +8,10 @@
 ## Introdução
 _Hollow_ é um jogo de plataforma 2D do subgênero _Metroidvania_ que pretende oferecer uma experiência inovadora ao jogar com as convenções do gênero. Ao controlar um personagem que inicialmente apenas se movimentar, em um cenário 2D de temática minimalista, o jogador irá descobrir conceitos como a "Gravidade", recebendo o poder de pular ao cair de um penhasco; ou a "Morte", recebendo o perigo de morrer ao matar um inimigo. Dessa forma, _Hollow_ irá moldar o personagem não a partir de itens coletáveis, mas a partir das ações tomadas pelo jogador.
 
-## Motivação
-O subgênero _Metroidvania_ tem visto uma ressurgência nos últimos anos devido ao mercado de jogos independentes. O objetivo de Hollow é aproveitar-se dessa ressurgência para encontrar espaço no mercado de games e introduzir novos conceitos ao subgênero Metroidvania.
+## Motivação/Justificativa
+Nos últimos anos, o subgênero _Metroidvania_ tem visto uma ressurgência no mercado de games devido a ascensão dos jogos independentes, ou _indies_. Estes jogos independentes, geralmente desenvolvidos por uma equipe pequena de desenvolvedores, ou até mesmo apenas uma pessoa, têm recebido grande aclamação crítica e sucesso financeiro mesmo sem o apoio de grandes desenvolvedoras ou publicadoras. Temos como exemplos recentes os jogos [_Ori and the Blind Forest_](https://www.orithegame.com/blind-forest/) e [_Hollow Knight_](http://hollowknight.com/).
+
+Desta forma, o objetivo de _Hollow_ é aproveitar-se da ressurgência do subgênero, e principalmente do seu sucesso na indústria independente, para introduzir novos conceitos à fórmula dos jogos _Metroidvania_.
 
 ## Objetivo Geral
 Desenvolver um jogo no subgênero _Metroidvania_ que honre as convenções estabelecidas por seus predecessores ao mesmo tempo que joga com as mesmas, criando uma experiência prazerosa através de um sistema de habilidades inovador que baseia-se nas ações do jogador.
@@ -81,7 +83,13 @@ Abaixo seguem as tecnologias que serão utilizadas no desenvolvimento do jogo:
 * O jogo será desenvolvido utilizando a ferramenta _Unity_, versão 2017;
 * A linguagem de programação utilizada será C#.
 
-![Unity](https://image.ibb.co/h7SD3y/unity.png)![C#](https://image.ibb.co/nOKbOy/download.png)
+![Unity](https://image.ibb.co/h7SD3y/unity.png)
+### _Unity_
+A ferramenta _Unity_, lançada pela primeira vez em 8 de Junho de 2005, é um dos mais popularas motores de jogos da atualidade, permitindo aos usuários a capacidade de criar jogos tanto 2D como 3D. A _Unity_ é notável por providenciar a capacidade de desenvolver jogos para diversas plataformas: desktops, consoles, dispositivos móveis e browsers.
+
+![C#](https://image.ibb.co/nOKbOy/download.png)
+### C#
+C# é uma linguagem de programação orientada a objetos desenvolvida pela Microsoft desde Julho de 2000. Sua sintaxe foi baseada no C++ porém possui diversas influências de outras linguagens como Object Pascal e Java.
 
 ## Cronograma
 ![Cronograma](https://i.imgur.com/obZz9cg.png)
@@ -106,3 +114,7 @@ Metroid (video game). Disponível em: https://en.wikipedia.org/wiki/Metroid_(vid
 Castlevania: Symphony of the Night. Disponível em: https://en.wikipedia.org/wiki/Castlevania:_Symphony_of_the_Night, acesso em: 25/06/18.
 
 Super Metroid. Disponível em: https://en.wikipedia.org/wiki/Super_Metroid, acesso em: 27/06/18.
+
+Unity. Disponível em: https://pt.wikipedia.org/wiki/Unity, acesso em: 22/09/18.
+
+C#. Disponível em: https://pt.wikipedia.org/wiki/C_Sharp, acesso em: 22/09/18.
