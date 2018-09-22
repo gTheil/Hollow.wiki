@@ -92,7 +92,7 @@ A ferramenta _Unity_, lançada pela primeira vez em 8 de Junho de 2005, é um do
 C# é uma linguagem de programação orientada a objetos desenvolvida pela Microsoft desde Julho de 2000. Sua sintaxe foi baseada no C++ porém possui diversas influências de outras linguagens como Object Pascal e Java.
 
 ## Cronograma
-![Cronograma](https://i.imgur.com/obZz9cg.png)
+![Cronograma](https://i.imgur.com/DmGuq3U.png)
 
 ### Legenda
 Abaixo segue a legenda do cronograma:
