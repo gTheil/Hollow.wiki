@@ -107,14 +107,14 @@ NUTT, Christian. The undying allure of the Metroidvania. **Gamasutra**, 2015. Di
 
 VALENS, Ana. Castlevania & Its Influence on Modern Indie Gaming. **Den of Geek**, 2016. Disponível em: <http://www.denofgeek.com/us/games/castlevania/258691/castlevania-its-influence-on-modern-indie-gaming> Acesso em: 25 de jun. de 2018.
 
-Metroidvania. **Wikipedia**. Disponível em: <https://en.wikipedia.org/wiki/Metroidvania>. Acesso em: 25 de jun. de 2018.
+Metroidvania. **Wikipedia**, 2018. Disponível em: <https://en.wikipedia.org/wiki/Metroidvania>. Acesso em: 25 de jun. de 2018.
 
-Metroid (video game). **Wikipedia**. Disponível em: <https://en.wikipedia.org/wiki/Metroid_(video_game)>. Acesso em: 25 de jun. de 2018.
+Metroid (video game). **Wikipedia**, 2018. Disponível em: <https://en.wikipedia.org/wiki/Metroid_(video_game)>. Acesso em: 25 de jun. de 2018.
 
-Castlevania: Symphony of the Night. **Wikipedia**. Disponível em: <https://en.wikipedia.org/wiki/Castlevania:_Symphony_of_the_Night>. Acesso em: 25 de jun. de 2018.
+Castlevania: Symphony of the Night. **Wikipedia**, 2018. Disponível em: <https://en.wikipedia.org/wiki/Castlevania:_Symphony_of_the_Night>. Acesso em: 25 de jun. de 2018.
 
-Super Metroid. **Wikipedia**. Disponível em: <https://en.wikipedia.org/wiki/Super_Metroid>. Acesso em: 27 de jun. de 2018.
+Super Metroid. **Wikipedia**, 2018. Disponível em: <https://en.wikipedia.org/wiki/Super_Metroid>. Acesso em: 27 de jun. de 2018.
 
-Unity. **Wikipedia**. Disponível em: <https://pt.wikipedia.org/wiki/Unity>. Acesso em: 22 de set. de 2018.
+Unity. **Wikipedia**, 2018. Disponível em: <https://pt.wikipedia.org/wiki/Unity>. Acesso em: 22 de set. de 2018.
 
-C#. **Wikipedia**. Disponível em: <https://pt.wikipedia.org/wiki/C_Sharp>. Acesso em: 22 de set. de 2018.
+C#. **Wikipedia**, 2018. Disponível em: <https://pt.wikipedia.org/wiki/C_Sharp>. Acesso em: 22 de set. de 2018.
