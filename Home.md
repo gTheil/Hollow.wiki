@@ -103,18 +103,18 @@ Abaixo segue a legenda do cronograma:
 ## Referências
 Abaixo seguem as referências utilizadas no desenvolvimento deste relatório:
 
-NUTT, Christian: The undying allure of the Metroidvania. Disponível em: https://www.gamasutra.com/view/news/236410/The_undying_allure_of_the_Metroidvania.php, acesso em: 25/06/18.
+NUTT, Christian. The undying allure of the Metroidvania. **Gamasutra**, 2015. Disponível em: <https://www.gamasutra.com/view/news/236410/The_undying_allure_of_the_Metroidvania.php>. Acesso em: 25 de jun. de 2018.
 
-VALENS, Ana: Castlevania & Its Influence on Modern Indie Gaming. Disponível em: http://www.denofgeek.com/us/games/castlevania/258691/castlevania-its-influence-on-modern-indie-gaming, acesso em: 25/06/18.
+VALENS, Ana. Castlevania & Its Influence on Modern Indie Gaming. **Den of Geek**, 2016. Disponível em: <http://www.denofgeek.com/us/games/castlevania/258691/castlevania-its-influence-on-modern-indie-gaming> Acesso em: 25 de jun. de 2018.
 
-Metroidvania. Disponível em: https://en.wikipedia.org/wiki/Metroidvania#History, acesso em 25/06/18.
+Metroidvania. **Wikipedia**. Disponível em: <https://en.wikipedia.org/wiki/Metroidvania>. Acesso em: 25 de jun. de 2018.
 
-Metroid (video game). Disponível em: https://en.wikipedia.org/wiki/Metroid_(video_game), acesso em: 25/06/18
+Metroid (video game). **Wikipedia**. Disponível em: <https://en.wikipedia.org/wiki/Metroid_(video_game)>. Acesso em: 25 de jun. de 2018.
 
-Castlevania: Symphony of the Night. Disponível em: https://en.wikipedia.org/wiki/Castlevania:_Symphony_of_the_Night, acesso em: 25/06/18.
+Castlevania: Symphony of the Night. **Wikipedia**. Disponível em: <https://en.wikipedia.org/wiki/Castlevania:_Symphony_of_the_Night>. Acesso em: 25 de jun. de 2018.
 
-Super Metroid. Disponível em: https://en.wikipedia.org/wiki/Super_Metroid, acesso em: 27/06/18.
+Super Metroid. **Wikipedia**. Disponível em: <https://en.wikipedia.org/wiki/Super_Metroid>. Acesso em: 27 de jun. de 2018.
 
-Unity. Disponível em: https://pt.wikipedia.org/wiki/Unity, acesso em: 22/09/18.
+Unity. **Wikipedia**. Disponível em: <https://pt.wikipedia.org/wiki/Unity>. Acesso em: 22 de set. de 2018.
 
-C#. Disponível em: https://pt.wikipedia.org/wiki/C_Sharp, acesso em: 22/09/18.
+C#. **Wikipedia**. Disponível em: <https://pt.wikipedia.org/wiki/C_Sharp>. Acesso em: 22 de set. de 2018.
