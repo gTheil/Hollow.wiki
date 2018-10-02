@@ -85,7 +85,7 @@ Abaixo seguem as tecnologias que serão utilizadas no desenvolvimento do jogo:
 
 ![Unity](https://image.ibb.co/h7SD3y/unity.png)
 ### _Unity_
-_Unity_, também conhecido como _Unity3D_ ou _UnityEngine_, é um motor de jogo proprietário, desenvolvido pela _Unity Technologies_. É considerada uma das grandes ferramentas de desenvolvimento de jogos da atualidade, juntamente com o _Unreal Engine_ da _EpicGames_.
+_Unity_, também conhecido como _Unity3D_ ou _UnityEngine_, é um motor de jogo proprietário, desenvolvido pela Unity Technologies. É considerada uma das grandes ferramentas de desenvolvimento de jogos da atualidade, juntamente com o _Unreal Engine_ da EpicGames.
 
 O _Unity_ oferece aos usuários ferramentas para a criação de jogos tanto 2D como 3D, suportando as seguintes APIs: Direct3D no Windows e Xbox 360; OpenGL no MacOS e Linux; OpenGL ES no Android e iOS; WebGL na Web. Os usuários possuem duas opções de linguagem de programação para o desenvolvimento dos scripts, que contêm o código do jogo: JavaScript e C#.
 
