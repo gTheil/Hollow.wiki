@@ -93,7 +93,11 @@ Além disso, o _Unity_ é notável por sua capacidade de desenvolvimento de jogo
 
 ![C#](https://image.ibb.co/nOKbOy/download.png)
 ### C#
-C# é uma linguagem de programação orientada a objetos desenvolvida pela Microsoft desde Julho de 2000. Sua sintaxe foi baseada no C++ porém possui diversas influências de outras linguagens como Object Pascal e Java.
+C# é uma linguagem de programação multiparadigma de tipagem forte, em desenvolvimento pela Microsoft desde julho de 2000 como parte da plataforma .NET. Sua sintaxe orientada a objetos foi baseada no C++, porém inclui influências de outras linguagens, como Object Pascal e, principalmente, Java.
+
+Entre os objetivos de design listados para o C#, temos: objetivo de ser uma linguagem simples, moderna, de propósito geral e orientada a objetos; fornecimento de suporte para princípios da engenharia de software, como verificação de tipo forte, de limites de array, detecção de tentativas de utilizar variáveis não inicializadas, entre outros; destino da linguagem à utilização no desenvolvimento de componentes para sistemas distribuídos, entre outros.
+
+O C# é uma linguagem simples, totalmente orientada a objetos, fortemente tipada, flexível, possui suporte a controle de versões, entre outras características. Sua sixtaxe é semelhante a outras linguagens de estilo C, como C++ e Java, possuindo características como: pontos e vírgulas utilizados para denotar o fim de uma declaração; chaves usadas para agrupar delcarações; declarações agrupadas em métodos, métodos em classes e classes em _namespaces_, entre outras.
 
 ## Cronograma
 ![Cronograma](https://i.imgur.com/DmGuq3U.png)
