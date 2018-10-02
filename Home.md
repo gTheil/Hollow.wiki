@@ -85,7 +85,11 @@ Abaixo seguem as tecnologias que serão utilizadas no desenvolvimento do jogo:
 
 ![Unity](https://image.ibb.co/h7SD3y/unity.png)
 ### _Unity_
-A ferramenta _Unity_, lançada pela primeira vez em 8 de Junho de 2005, é um dos mais popularas motores de jogos da atualidade, permitindo aos usuários a capacidade de criar jogos tanto 2D como 3D. A _Unity_ é notável por providenciar a capacidade de desenvolver jogos para diversas plataformas: desktops, consoles, dispositivos móveis e browsers.
+_Unity_, também conhecido como _Unity3D_ ou _UnityEngine_, é um motor de jogo proprietário, desenvolvido pela _Unity Technologies_. É considerada uma das grandes ferramentas de desenvolvimento de jogos da atualidade, juntamente com o _Unreal Engine_ da _EpicGames_.
+
+O _Unity_ oferece aos usuários ferramentas para a criação de jogos tanto 2D como 3D, suportando as seguintes APIs: Direct3D no Windows e Xbox 360; OpenGL no MacOS e Linux; OpenGL ES no Android e iOS; WebGL na Web. Os usuários possuem duas opções de linguagem de programação para o desenvolvimento dos scripts, que contêm o código do jogo: JavaScript e C#.
+
+Além disso, o _Unity_ é notável por sua capacidade de desenvolvimento de jogos para diversas plataformas. Os usuários têm a opção de criar jogos para desktops, consoles, dispositivos móveis e web browsers. Entre as plataformas suportadas estão: Windows, OS X, Linux, PlayStation 4, PlayStation Vita, Xbox One, Nintendo 3DS, Nintendo Switch, iOS, _Unity_ Web Player, entre outras.
 
 ![C#](https://image.ibb.co/nOKbOy/download.png)
 ### C#
