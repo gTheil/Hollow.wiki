@@ -5,6 +5,8 @@
 * Orientador: Dartagnan Dias de Farias
 * Co-orientador: Carlos Vinícius Rasch Alves
 
+[Artigo no Overleaf](https://www.overleaf.com/read/dymcrdkysydz)
+
 ## Introdução
 _Hollow_ é um jogo de plataforma 2D do subgênero _Metroidvania_ que pretende oferecer uma experiência inovadora ao jogar com as convenções do gênero. Ao controlar um personagem que inicialmente apenas se movimentar, em um cenário 2D de temática minimalista, o jogador irá descobrir conceitos como a "Gravidade", recebendo o poder de pular ao cair de um penhasco; ou a "Morte", recebendo o perigo de morrer ao matar um inimigo. Dessa forma, _Hollow_ irá moldar o personagem não a partir de itens coletáveis, mas a partir das ações tomadas pelo jogador.
 
@@ -27,8 +29,7 @@ Abaixo seguem os objetivos específicos necessários para o desenvolvimento do j
 * Desenvolver magias para uso pelo personagem;
 * Desenvolver o mapa do jogo, o qual o personagem deve explorar;
 * Implementar arte para representar os elementos do jogo;
-* Implementar áudio (música e efeitos sonoros);
-* Escrever o documento de Game Design, detalhando todos os aspectos da criação e documentação do jogo.
+* Implementar áudio (música e efeitos sonoros).
 
 ## Referencial Teórico
 _Metroidvania_ é um subgênero do gênero ação-aventura de games. O termo, cuja origem não é clara, é um amálgama dos títulos _Metroid_ e _Castlevania_, pois são considerados jogos deste subgênero aqueles que possuem características de jogabilidade similares àquelas compartilhadas entre os jogos _Metroid_, lançado para o _Nintendo Entertainment System_ em 1986 e _Castlevania: Symphony of the Night_, lançado para o _PlayStation_ em 1997;
@@ -100,7 +101,7 @@ Entre os objetivos de design listados para o C#, temos: objetivo de ser uma ling
 O C# é uma linguagem simples, totalmente orientada a objetos, fortemente tipada, flexível, possui suporte a controle de versões, entre outras características. Sua sixtaxe é semelhante a outras linguagens de estilo C, como C++ e Java, possuindo características como: pontos e vírgulas utilizados para denotar o fim de uma declaração; chaves usadas para agrupar delcarações; declarações agrupadas em métodos, métodos em classes e classes em _namespaces_, entre outras.
 
 ## Cronograma
-![Cronograma](https://i.imgur.com/DmGuq3U.png)
+![Cronograma](https://i.imgur.com/ntM9jAu.png)
 
 ### Legenda
 Abaixo segue a legenda do cronograma:
