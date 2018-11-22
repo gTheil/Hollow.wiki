@@ -101,7 +101,7 @@ Entre os objetivos de design listados para o C#, temos: objetivo de ser uma ling
 O C# é uma linguagem simples, totalmente orientada a objetos, fortemente tipada, flexível, possui suporte a controle de versões, entre outras características. Sua sixtaxe é semelhante a outras linguagens de estilo C, como C++ e Java, possuindo características como: pontos e vírgulas utilizados para denotar o fim de uma declaração; chaves usadas para agrupar delcarações; declarações agrupadas em métodos, métodos em classes e classes em _namespaces_, entre outras.
 
 ## Cronograma
-![Cronograma](https://i.imgur.com/ntM9jAu.png)
+![Cronograma](https://i.imgur.com/sPXgyWf.png)
 
 ### Legenda
 Abaixo segue a legenda do cronograma:
