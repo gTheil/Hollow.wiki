@@ -75,10 +75,6 @@ Abaixo seguem os requisitos não-funcionais levantados para o jogo:
 * [RFN 003] O jogo requer placa de vídeo com suporte a DirectX 10 para ser executado;
 * [RFN 004] O jogo requer CPU com suporte ao conjunto de instruções SSE2 para ser executado.
 
-## Diagramas de Game Design
-Abaixo segue um link para a página onde são exibidos e explicados os diagramas de Game Design elaborados para o jogo:
-* [Game Design](https://github.com/gTheil/Hollow/wiki/Game-Design)
-
 ## Tecnologias
 Abaixo seguem as tecnologias que serão utilizadas no desenvolvimento do jogo:
 * O jogo será desenvolvido utilizando a ferramenta _Unity_, versão 2017;
@@ -101,7 +97,7 @@ Entre os objetivos de design listados para o C#, temos: objetivo de ser uma ling
 O C# é uma linguagem simples, totalmente orientada a objetos, fortemente tipada, flexível, possui suporte a controle de versões, entre outras características. Sua sixtaxe é semelhante a outras linguagens de estilo C, como C++ e Java, possuindo características como: pontos e vírgulas utilizados para denotar o fim de uma declaração; chaves usadas para agrupar delcarações; declarações agrupadas em métodos, métodos em classes e classes em _namespaces_, entre outras.
 
 ## Cronograma
-![Cronograma](https://i.imgur.com/sPXgyWf.png)
+![Cronograma](https://i.imgur.com/IJyYOCb.png)
 
 ### Legenda
 Abaixo segue a legenda do cronograma:
